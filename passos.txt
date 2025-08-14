@@ -1,0 +1,10 @@
+Configurar o GIT
+git config --global user.name kaiane-git
+git config --global user.email kaianea085@gmail
+
+Criando um projeto
+dotnet new mvc -o BlogKaiane
+
+Executar projeto
+cd BlogKaiane
+dotnet whatch run
